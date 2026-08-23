@@ -1,7 +1,5 @@
 Welcome to the DevTITANS-Hands-On-Android-Equipe-1 wiki!
 
-# DevTITANS - Hands-On Android - Equipe 1
-
 **PlainText App - Gerenciador de Senhas**
 
 Bem-vindo à Wiki do projeto PlainText da Equipe 1 do Hands-On Android do DevTITANS!
