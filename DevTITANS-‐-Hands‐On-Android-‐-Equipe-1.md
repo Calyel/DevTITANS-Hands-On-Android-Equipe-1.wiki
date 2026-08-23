@@ -1,8 +1,6 @@
-Welcome to the DevTITANS-Hands-On-Android-Equipe-1 wiki!
+Bem-vindo à Wiki do projeto PlainText da Equipe 1 do Hands-On Android do DevTITANS!
 
 **PlainText App - Gerenciador de Senhas**
-
-Bem-vindo à Wiki do projeto PlainText da Equipe 1 do Hands-On Android do DevTITANS!
 
 Este projeto consiste em implementar um aplicativo de gerenciamento de senhas usando Kotlin e Jetpack Compose, com persistência de dados local e navegação entre telas.
 
