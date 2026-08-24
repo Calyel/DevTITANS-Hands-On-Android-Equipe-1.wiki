@@ -1,8 +1,4 @@
-# DevTITANS - Hands-On Android - Equipe 1
-
-**Marciano Campos** edited this page 17 hours ago · 3 revisions
-
-Bem-vindo à Wiki do projeto **PlainText** da Equipe 1 do Hands-On Android do DevTITANS!
+# Bem-vindo à Wiki do projeto **PlainText** da Equipe 1 do Hands-On Android do DevTITANS!
 
 ---
 
