@@ -1,42 +1,76 @@
-Bem-vindo à Wiki do projeto PlainText da Equipe 1 do Hands-On Android do DevTITANS!
+# DevTITANS - Hands-On Android - Equipe 1
 
-**PlainText App - Gerenciador de Senhas**
+**Marciano Campos** edited this page 17 hours ago · 3 revisions
 
-Este projeto consiste em implementar um aplicativo de gerenciamento de senhas usando Kotlin e Jetpack Compose, com persistência de dados local e navegação entre telas.
+Bem-vindo à Wiki do projeto **PlainText** da Equipe 1 do Hands-On Android do DevTITANS!
+
+---
+
+## PlainText App - Gerenciador de Senhas
+
+Este projeto consiste em implementar um aplicativo de gerenciamento de senhas usando **Kotlin** e **Jetpack Compose**, com persistência de dados local e navegação entre telas.
 
 ---
 
 ## 📚 Páginas da Wiki
 
-A documentação está organizada nas seguintes páginas:
+A documentação está organizada de acordo com as tarefas do Hands-On:
 
-- **[1 - Configuração do Ambiente](1---Configuracao-do-Ambiente)**
-  - Instalação do Android Studio, SDK e configuração do projeto.
+- **[2.1 - Login Screen Composable](2.1---Login-Screen-Composable)**
+  - Implementação da tela de login com Jetpack Compose.
 
-- **[2 - Telas e Navegação](2---Telas-e-Navegacao)**
-  - Estrutura das telas (Login, Preferências, Lista, Edição).
-  - Navegação entre telas usando Navigation Compose.
+- **[2.2 - LoginScreen ViewModel](2.2---LoginScreen-ViewModel)**
+  - Lógica de autenticação e estado da tela de login.
 
-- **[3 - Banco de Dados e Persistência](3---Banco-de-Dados-e-Persistencia)**
-  - Configuração do Room, entidades, DAOs e repositórios.
-  - Injeção de dependência com Hilt.
+- **[3.1 - Preferencias ViewModel](3.1---Preferencias-ViewModel)**
+  - Gerenciamento de estado das preferências do usuário.
 
-- **[4 - ViewModels e Estados](4---ViewModels-e-Estados)**
-  - Gerenciamento de estado com ViewModel e StateFlow.
-  - Exemplos de implementação (Login, Preferências, Lista).
+- **[3.2 - Preferencias Navegação](3.2---Preferencias-Navegacao)**
+  - Navegação entre a tela de Login e Preferências.
 
-- **[5 - Preferências (Tarefas 3.1, 3.2, 3.3)](5---Preferencias)**
-  - Implementação da tela de Preferências.
-  - Integração com a tela de Login.
+- **[3.3 - Preferencias Composable](3.3---Preferencias-Composable)**
+  - Interface da tela de Preferências.
 
-- **[6 - Finalização e Entrega](6---Finalizacao-e-Entrega)**
-  - README, Wiki e organização do repositório.
+- **[4 - Autenticação](4---Autenticacao)**
+  - Validação de credenciais e fluxo de login.
+
+- **[5 - List Composable](5---List-Composable)**
+  - Exibição da lista de senhas salvas.
+
+- **[6 - Banco de dados das Senhas](6---Banco-de-dados-das-Senhas)**
+  - Configuração do Room e entidades.
+
+- **[6.1 - List ViewModel](6.1---List-ViewModel)**
+  - Lógica de exibição e gerenciamento da lista.
+
+- **[6.2 - List Navegação](6.2---List-Navegacao)**
+  - Navegação para detalhes e edição.
+
+- **[7 - EditList Composable](7---EditList-Composable)**
+  - Tela de edição de senhas.
+
+- **[7.1 - EditList Navegação](7.1---EditList-Navegacao)**
+  - Navegação entre lista e edição.
 
 ---
 
 ## 👥 Equipe
 
-- **Marciano Campos** - Preferências e Integração com Login
-- **Emerson Sena** - Telas e Autenticação
-- **Gabrielly** - Banco de Dados
-- **Kevin Freitas** - EditList e Navegação
+| Integrante | Responsabilidade |
+|------------|------------------|
+| **Marciano Campos** | Preferências e Integração com Login |
+| **Emerson Sena** | Telas e Autenticação |
+| **Gabrielly** | Banco de Dados |
+| **Kevin Freitas** | EditList e Navegação |
+
+---
+
+## 📎 Links Úteis
+
+- [Repositório do Projeto](https://github.com/Calyel/DevTITANS-Hands-On-Android-Equipe-1)
+- [Documentação do Jetpack Compose](https://developer.android.com/jetpack/compose)
+- [Room Persistence Library](https://developer.android.com/training/data-storage/room)
+
+---
+
+**Clone este wiki localmente:**
