@@ -53,6 +53,7 @@ A documentação está organizada de acordo com as tarefas do Hands-On:
 
 | Integrante | Responsabilidade |
 |------------|------------------|
+| **Calyel Junio* | Tela de Login |
 | **Marciano Campos** | Preferências e Integração com Login |
 | **Emerson Sena** | Telas e Autenticação |
 | **Gabrielly** | Banco de Dados |
