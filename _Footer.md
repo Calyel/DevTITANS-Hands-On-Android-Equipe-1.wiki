@@ -32,7 +32,7 @@ A documentação está organizada de acordo com as tarefas do Hands-On:
 - **[5 - List Composable](5---List-Composable)**
   - Exibição da lista de senhas salvas.
 
-- **[6 - Banco de dados das Senhas](6---Banco-de-dados-das-Senhas)**
+- **[6.0 - Banco de dados das Senhas](6.0-‐-Banco-de-dados-das-Senhas)**
   - Configuração do Room e entidades.
 
 - **[6.1 - List ViewModel](6.1---List-ViewModel)**
