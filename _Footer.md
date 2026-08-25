@@ -38,7 +38,7 @@ A documentação está organizada de acordo com as tarefas do Hands-On:
 - **[6.1 - List ViewModel](6.1---List-ViewModel)**
   - Lógica de exibição e gerenciamento da lista.
 
-- **[6.2 - List Navegação](6.2---List-Navegacao)**
+- **[6.2 - List Navegação](6.2-‐-List-Navegação)**
   - Navegação para detalhes e edição.
 
 - **[7 - EditList Composable](7---EditList-Composable)**
