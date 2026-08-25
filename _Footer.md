@@ -26,7 +26,7 @@ A documentação está organizada de acordo com as tarefas do Hands-On:
 - **[3.3 - Preferencias Composable](3.3---Preferencias-Composable)**
   - Interface da tela de Preferências.
 
-- **[4 - Autenticação](4---Autenticacao)**
+- **[4.0 - Autenticação](4---Autenticação)**
   - Validação de credenciais e fluxo de login.
 
 - **[5 - List Composable](5---List-Composable)**
