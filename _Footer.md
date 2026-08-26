@@ -29,7 +29,7 @@ A documentação está organizada de acordo com as tarefas do Hands-On:
 - **[4.0 - Autenticação](4.0---Autenticação)**
   - Validação de credenciais e fluxo de login.
 
-- **[5 - List Composable](5---List-Composable)**
+- **[5.0 - List Composable](5.0---List-Composable)**
   - Exibição da lista de senhas salvas.
 
 - **[6.0 - Banco de dados das Senhas](6.0-‐-Banco-de-dados-das-Senhas)**
@@ -41,7 +41,7 @@ A documentação está organizada de acordo com as tarefas do Hands-On:
 - **[6.2 - List Navegação](6.2-‐-List-Navegação)**
   - Navegação para detalhes e edição.
 
-- **[7 - EditList Composable](7---EditList-Composable)**
+- **[7.0 - EditList Composable](7.0---EditList-Composable)**
   - Tela de edição de senhas.
 
 - **[7.1 - EditList Navegação](7.1---EditList-Navegacao)**
